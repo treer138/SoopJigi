@@ -1,6 +1,6 @@
 (()=>{
   'use strict';
-  const version='10.0.4';
+  const version='Beta 1';
   const config={...cqSettings.video,sharpness:45};
   const selector='video#livePlayer';
   // Leave playback and any separate player overlays untouched.

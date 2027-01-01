@@ -1,6 +1,6 @@
-<p align="center"><img src="https://raw.githubusercontent.com/treer138/SoopJigi/bd55a1c4cc70773bc7fa86064b8518767e4c4f35/soopjigi.svg" width="100%" alt="숲지기 · SoopJigi 1080p 라이브 영상 보정"></p>
+<p align="center"><img src="./soopjigi.svg" width="100%" alt="숲지기 · SoopJigi 1080p 라이브 영상 보정"></p>
 
-<h1 align="center">숲지기 · SoopJigi</h1>
+<h1 align="center">숲지기 · SoopJigi · Beta 1</h1>
 
 <p align="center">
   <strong>SOOP 라이브를 큰 화면에서도 선명하게, 빠른 움직임은 더 부드럽게.</strong><br>
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/treer138/SoopJigi/releases/download/v10.0.4/SoopJigi-10.0.4.zip">↓ 숲지기 10.0.4 다운로드 (.zip)</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/treer138/SoopJigi/releases/tag/v10.0.4">릴리스 노트</a>
+  <strong><a href="https://github.com/treer138/SoopJigi/releases/download/beta-1/SoopJigi-Beta-1.zip">↓ 숲지기 Beta 1 다운로드 (.zip)</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/treer138/SoopJigi/releases/tag/beta-1">릴리스 노트</a>
   &nbsp; · &nbsp; <a href="./PRIVACY.md">개인정보 처리</a>
 </p>
 
@@ -28,10 +28,10 @@
 
 ### 1. 압축 풀기
 
-[SoopJigi-10.0.4.zip](https://github.com/treer138/SoopJigi/releases/download/v10.0.4/SoopJigi-10.0.4.zip)을 내려받아 계속 보관할 위치에 풉니다. 브라우저가 이 폴더에서 파일을 읽으므로 설치 후에도 그대로 두세요.
+[SoopJigi-Beta-1.zip](https://github.com/treer138/SoopJigi/releases/download/beta-1/SoopJigi-Beta-1.zip)을 내려받아 계속 보관할 위치에 풉니다. 브라우저가 이 폴더에서 파일을 읽으므로 설치 후에도 그대로 두세요.
 
 ```text
-SoopJigi-10.0.4/          ← 브라우저에서 선택할 폴더
+SoopJigi-Beta-1/          ← 브라우저에서 선택할 폴더
 ├── manifest.json
 ├── popup.html
 ├── enhance.js
@@ -48,7 +48,7 @@ SoopJigi-10.0.4/          ← 브라우저에서 선택할 폴더
 
 1. 기존 숲지기가 있다면 중복 실행을 막기 위해 먼저 꺼 주세요.
 2. 위 주소에서 **개발자 모드**를 켜고 **압축해제된 확장 프로그램을 로드** 또는 **Load unpacked**를 누릅니다.
-3. 압축을 푼 폴더를 선택하고 목록에 **숲지기 10.0.4**가 표시되는지 확인합니다.
+3. 압축을 푼 폴더를 선택하고 목록에 **숲지기 Beta 1**이 표시되는지 확인합니다.
 4. 브라우저 도구 모음에 숲지기를 고정하면 방송을 보면서 설정을 바꾸기 편합니다.
 
 ### 3. 첫 방송에서 확인하기
@@ -107,4 +107,4 @@ SOOP 라이브 탭을 새로고침하고 방송을 재생한 뒤 플레이어에
 
 SOOP이 제작하거나 후원하는 제품이 아닙니다. 서비스 이용 조건을 지켜 주세요.
 
-[개인정보 처리](PRIVACY.md) · [AMD FSR 라이선스](LICENSE-FSR.txt) · [FullCheese 라이선스](LICENSE-FullCheese.txt) · [맨 위로 ↑](#숲지기--soopjigi)
+[개인정보 처리](PRIVACY.md) · [AMD FSR 라이선스](LICENSE-FSR.txt) · [FullCheese 라이선스](LICENSE-FullCheese.txt) · [맨 위로 ↑](#숲지기--soopjigi--beta-1)

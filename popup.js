@@ -3,8 +3,8 @@ const el=id=>document.getElementById(id);
 const text=(id,v)=>{el(id).textContent=v};
 const defaults={...cqSettings.video};
 
-const version=chrome.runtime.getManifest().version;
-text('version','v'+version);
+const manifest=chrome.runtime.getManifest();
+text('version',manifest.version_name || 'v'+manifest.version);
 function controls(){
   el('interpolate').disabled=el('eco').disabled=!el('upscale').checked;
 }
