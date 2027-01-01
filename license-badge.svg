@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="24" viewBox="0 0 120 24" role="img" aria-label="License: MIT">
+  <title>License: MIT</title>
+  <defs>
+    <linearGradient id="accent">
+      <stop stop-color="#67e8e8"/>
+      <stop offset="1" stop-color="#63abff"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="24" rx="6" fill="#101c39"/>
+  <path d="M68 0H114Q120 0 120 6V18Q120 24 114 24H68Z" fill="url(#accent)"/>
+  <g font-family="Verdana,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="34" y="16.5" fill="#fff">License</text>
+    <text x="94" y="16.5" fill="#101632" font-weight="bold">MIT</text>
+  </g>
+</svg>

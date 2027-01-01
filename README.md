@@ -2,6 +2,8 @@
 
 <h1 align="center">숲지기 · SoopJigi · Beta 1</h1>
 
+<p align="center"><a href="LICENSE"><img src="license-badge.svg" width="120" height="24" alt="MIT License"></a></p>
+
 <p align="center">
   <strong>SOOP 라이브를 큰 화면에서도 선명하게, 빠른 움직임은 더 부드럽게.</strong><br>
   1920×1080 라이브 영상을 내 PC에서 보정하는 비공식 Chromium 확장 프로그램입니다.
@@ -10,6 +12,7 @@
 <p align="center">
   <strong><a href="https://github.com/treer138/SoopJigi/releases/download/beta-1/SoopJigi-Beta-1.zip">↓ 숲지기 Beta 1 다운로드 (.zip)</a></strong>
   &nbsp; · &nbsp; <a href="https://github.com/treer138/SoopJigi/releases/tag/beta-1">릴리스 노트</a>
+  &nbsp; · &nbsp; <a href="https://github.com/treer138/SoopJigi/releases/download/beta-1/SHA256SUMS.txt">SHA-256</a>
   &nbsp; · &nbsp; <a href="./PRIVACY.md">개인정보 처리</a>
 </p>
 
@@ -107,4 +110,4 @@ SOOP 라이브 탭을 새로고침하고 방송을 재생한 뒤 플레이어에
 
 SOOP이 제작하거나 후원하는 제품이 아닙니다. 서비스 이용 조건을 지켜 주세요.
 
-[개인정보 처리](PRIVACY.md) · [AMD FSR 라이선스](LICENSE-FSR.txt) · [FullCheese 라이선스](LICENSE-FullCheese.txt) · [맨 위로 ↑](#숲지기--soopjigi--beta-1)
+[MIT 라이선스](LICENSE) · [외부 코드 고지](THIRD_PARTY_NOTICES.md) · [개인정보 처리](PRIVACY.md) · [AMD FSR 라이선스](LICENSE-FSR.txt) · [FullCheese 라이선스](LICENSE-FullCheese.txt) · [맨 위로 ↑](#숲지기--soopjigi--beta-1)
