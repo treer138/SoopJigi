@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-label="숲지기 · SOOP 1080p Live">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-label="숲지기 · SoopJigi 1080p Live">
 <defs>
   <linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#091423"/><stop offset=".55" stop-color="#102b49"/><stop offset="1" stop-color="#165671"/></linearGradient>
   <radialGradient id="glow"><stop stop-color="#78ffe3" stop-opacity=".65"/><stop offset="1" stop-color="#4ddcec" stop-opacity="0"/></radialGradient>
@@ -171,6 +171,6 @@
 <g fill="none" stroke="#a0ffed" stroke-width="4" stroke-linecap="round"><path d="M799 106V78Q799 65 812 65H851M1055 65H1094Q1107 65 1107 78V106M799 206V234Q799 247 812 247H851M1055 247H1094Q1107 247 1107 234V206"/></g>
 <g font-family="Arial, 'Malgun Gothic', sans-serif">
 <circle cx="78" cy="75" r="6" fill="#62f3df"/><text x="98" y="82" fill="#86efdc" font-weight="bold" font-size="18" letter-spacing="4">LIVE VIDEO ENHANCEMENT</text>
-<text x="65" y="195" fill="#f4fbff" font-weight="bold" font-size="100" letter-spacing="-5">숲지기<tspan dx="30" font-size="49" font-weight="400" letter-spacing="2" fill="#7cebd8">SOOP</tspan></text>
+<text x="65" y="195" fill="#f4fbff" font-weight="bold" font-size="100" letter-spacing="-5">숲지기<tspan dx="30" font-size="49" font-weight="400" letter-spacing="2" fill="#7cebd8">SoopJigi</tspan></text>
 <text x="73" y="256" fill="#c1d6e9" font-size="23" letter-spacing="1">1080p Live &#160; / &#160; WebGPU &#160; / &#160; WebGL 2</text>
 </g></g></svg>

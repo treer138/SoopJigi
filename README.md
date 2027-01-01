@@ -1,6 +1,6 @@
-<p align="center"><img src="./soopjigi.svg" width="100%" alt="숲지기 · SOOP 1080p 라이브 영상 보정"></p>
+<p align="center"><img src="./soopjigi.svg" width="100%" alt="숲지기 · SoopJigi 1080p 라이브 영상 보정"></p>
 
-<h1 align="center">숲지기</h1>
+<h1 align="center">숲지기 · SoopJigi</h1>
 
 <p align="center">
   <strong>SOOP 라이브를 큰 화면에서도 선명하게, 빠른 움직임은 더 부드럽게.</strong><br>
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/treer138/SOOP/releases/download/v10.0.4/SOOP-10.0.4.zip">↓ 숲지기 10.0.4 다운로드 (.zip)</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/treer138/SOOP/releases/tag/v10.0.4">릴리스 노트</a>
+  <strong><a href="https://github.com/treer138/SoopJigi/releases/download/v10.0.4/SoopJigi-10.0.4.zip">↓ 숲지기 10.0.4 다운로드 (.zip)</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/treer138/SoopJigi/releases/tag/v10.0.4">릴리스 노트</a>
   &nbsp; · &nbsp; <a href="./PRIVACY.md">개인정보 처리</a>
 </p>
 
@@ -28,10 +28,10 @@
 
 ### 1. 압축 풀기
 
-[SOOP-10.0.4.zip](https://github.com/treer138/SOOP/releases/download/v10.0.4/SOOP-10.0.4.zip)을 내려받아 계속 보관할 위치에 풉니다. 브라우저가 이 폴더에서 파일을 읽으므로 설치 후에도 그대로 두세요.
+[SoopJigi-10.0.4.zip](https://github.com/treer138/SoopJigi/releases/download/v10.0.4/SoopJigi-10.0.4.zip)을 내려받아 계속 보관할 위치에 풉니다. 브라우저가 이 폴더에서 파일을 읽으므로 설치 후에도 그대로 두세요.
 
 ```text
-SOOP-10.0.4/          ← 브라우저에서 선택할 폴더
+SoopJigi-10.0.4/          ← 브라우저에서 선택할 폴더
 ├── manifest.json
 ├── popup.html
 ├── enhance.js
@@ -102,9 +102,9 @@ SOOP 라이브 탭을 새로고침하고 방송을 재생한 뒤 플레이어에
 ## 권한과 문의
 
 - `storage` 권한으로 세 가지 설정을 기기에 저장합니다. 실행 범위는 `play.sooplive.com`과 `play.sooplive.co.kr`의 HTTPS 페이지입니다.
-- [문제 제보](https://github.com/treer138/SOOP/issues)에는 브라우저, GPU, 입력 해상도, 설정과 재현 순서를 적어 주세요. 계정 정보나 방송 화면, 채팅은 제외해 주세요.
+- [문제 제보](https://github.com/treer138/SoopJigi/issues)에는 브라우저, GPU, 입력 해상도, 설정과 재현 순서를 적어 주세요. 계정 정보나 방송 화면, 채팅은 제외해 주세요.
 - 영상 보정에는 AMD FidelityFX Super Resolution 1의 EASU와 RCAS를 수정한 코드가 포함됩니다.
 
 SOOP이 제작하거나 후원하는 제품이 아닙니다. 서비스 이용 조건을 지켜 주세요.
 
-[개인정보 처리](PRIVACY.md) · [AMD FSR 라이선스](LICENSE-FSR.txt) · [FullCheese 라이선스](LICENSE-FullCheese.txt) · [맨 위로 ↑](#숲지기)
+[개인정보 처리](PRIVACY.md) · [AMD FSR 라이선스](LICENSE-FSR.txt) · [FullCheese 라이선스](LICENSE-FullCheese.txt) · [맨 위로 ↑](#숲지기--soopjigi)
