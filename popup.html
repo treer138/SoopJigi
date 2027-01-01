@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>숲지기</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:344px;padding:16px 18px;background:#091423;color:#eff7ff;font:14px/1.5 system-ui,'Malgun Gothic',sans-serif;letter-spacing:-.25px}
+header,h1,.bar,label{display:flex;align-items:center;gap:10px}
+header,.bar{justify-content:space-between}
+header{margin-bottom:14px}
+h1{margin:0;font-size:20px;letter-spacing:-.7px}
+small,p,footer{font-size:12px;color:#acbfd6;margin:0}
+header small{font:12px system-ui;color:#9fb9d4}
+section{position:relative;isolation:isolate;overflow:hidden;background:#10243e;border:1px solid #244567;border-radius:16px;padding:12px 15px 14px;margin-bottom:5px;font-variant-numeric:tabular-nums}
+.forest{position:absolute;top:0;left:0;width:100%;z-index:-1}
+.bar{color:#83f6ec;font-size:12px;font-weight:700}
+#backend{font-size:11px;color:#e2f9ff}
+strong{font-size:38px;line-height:1.35;letter-spacing:-1.4px}
+#rate,#source{font-size:12px;color:#d0e5ff}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:9px 20px;margin:13px 0 0;border-top:1px solid #2a4562;padding-top:11px}
+dt{color:#a7c3df;font-size:11px}dd{margin:0;font-weight:650}
+label{min-height:46px;cursor:pointer;font-weight:600;border-bottom:1px solid #1c2b40}
+label svg{width:18px;height:18px;stroke:#81b8ff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.85;fill:none}
+label:has(input:checked) svg{stroke:#61e5e6}
+input{margin:0 0 0 auto;appearance:none;cursor:pointer;background:#40536a;width:38px;height:22px;border-radius:20px}
+input:before{content:"";display:block;width:16px;height:16px;border-radius:50%;background:white;margin:3px}
+input:checked{background:linear-gradient(110deg,#50aaff,#62f3df)}
+input:checked:before{transform:translateX(16px);background:#092147}
+input:disabled{opacity:.42;cursor:default}input:focus-visible{outline:2px solid #88c6ff;outline-offset:3px}
+p{padding-top:11px;line-height:1.6}footer{color:#ffbfab}
+
+</style>
+<header><h1><img width="32" height="32" src="icon48.png" alt="">숲지기</h1><small id="version"></small></header>
+<section><svg class="forest" aria-hidden="true" viewBox="0 0 306 114"><defs><linearGradient id="fog"><stop stop-color="#153255"/><stop offset="1" stop-color="#22759a"/></linearGradient><linearGradient id="shade"><stop offset=".35" stop-color="#112640"/><stop offset="1" stop-color="#112640" stop-opacity="0"/></linearGradient></defs><path fill="url(#fog)" d="M0 0H306V114H0Z"/><circle cx="254" cy="47" r="15" fill="#94f6ef"/><path fill="#27628b" d="M100 96L203 38L239 64L276 45L306 62V114H100Z"/><path fill="#184870" d="M90 95L182 68L220 82L306 39V114H90Z"/><path d="M175 113v-8h-9l6-10h-4l7-0 7 0h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M181 113v-8h-9l6-10h-4l7-7.649999999999999 7 7.649999999999999h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M187 113v-8h-9l6-10h-4l7-4.300000000000001 7 4.300000000000001h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M193 113v-8h-9l6-10h-4l7-17.950000000000003 7 17.950000000000003h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M199 113v-8h-9l6-10h-4l7-4.600000000000001 7 4.600000000000001h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M205 113v-8h-9l6-10h-4l7-22.25 7 22.25h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M211 113v-8h-9l6-10h-4l7-11.899999999999999 7 11.899999999999999h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M217 113v-8h-9l6-10h-4l7-35.55 7 35.55h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M223 113v-8h-9l6-10h-4l7-9.2 7 9.2h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M229 113v-8h-9l6-10h-4l7-19.85 7 19.85h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M235 113v-8h-9l6-10h-4l7-42.5 7 42.5h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M241 113v-8h-9l6-10h-4l7-7.149999999999999 7 7.149999999999999h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M247 113v-8h-9l6-10h-4l7-14.799999999999997 7 14.799999999999997h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M253 113v-8h-9l6-10h-4l7-11.450000000000003 7 11.450000000000003h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M259 113v-8h-9l6-10h-4l7-25.1 7 25.1h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M265 113v-8h-9l6-10h-4l7-11.75 7 11.75h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M271 113v-8h-9l6-10h-4l7-29.4 7 29.4h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M277 113v-8h-9l6-10h-4l7-19.049999999999997 7 19.049999999999997h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M283 113v-8h-9l6-10h-4l7-42.7 7 42.7h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M289 113v-8h-9l6-10h-4l7-16.35 7 16.35h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M295 113v-8h-9l6-10h-4l7-27 7 27h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path d="M301 113v-8h-9l6-10h-4l7-49.650000000000006 7 49.650000000000006h-4l6 10h-9" fill="#10243e" stroke="#10243e" stroke-width="2"/><path fill="#10243e" d="M160 104L306 98V114H160Z"/><path fill="url(#shade)" d="M0 0H306V114H0Z"/></svg>
+<div class="bar"><span id="state">연결 확인 중</span><span id="backend"></span></div>
+<div><strong id="output">–</strong> <span id="rate">fps</span></div>
+<small id="source">1080p 라이브를 열어 주세요.</small>
+<dl>
+<div><dt>보정 해상도</dt><dd id="size">–</dd></div>
+<div><dt>원본 누락 / 전체</dt><dd id="drops">–</dd></div>
+<div><dt>보간 지연 추정</dt><dd id="delay">–</dd></div>
+<div><dt title="렌더링 표본 시간">GPU 처리 시간</dt><dd id="time">–</dd></div>
+</dl>
+</section>
+
+<label><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3Q10 11 2 12Q10 13 10 21Q11 13 19 12Q11 11 10 3Z M18 2v6 M15 5h6"/></svg>화면 개선<input type="checkbox" role="switch" id="upscale" disabled></label>
+<label><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6l6 6-6 6 M13 6l6 6-6 6"/></svg>자동 프레임 보간<input type="checkbox" role="switch" id="interpolate" disabled></label>
+<label><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 18C1 9 10 5 21 3C20 15 16 22 5 18Z M3 21l11-11"/></svg>GPU 절약 모드<input type="checkbox" role="switch" id="eco" disabled></label>
+
+<p>SOOP에서 1080p를 직접 선택해 주세요.<br>절약 모드는 출력 해상도를 1080p로 제한합니다.</p>
+<footer role="alert"></footer>
+<script src="settings.js"></script><script src="popup.js"></script></html>
