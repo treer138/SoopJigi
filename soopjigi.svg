@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-label="숲지기 · SOOP 1080p Live">
+<defs>
+  <linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#091423"/><stop offset=".55" stop-color="#102b49"/><stop offset="1" stop-color="#165671"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#78ffe3" stop-opacity=".65"/><stop offset="1" stop-color="#4ddcec" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fade"><stop stop-color="#0b192e"/><stop offset=".35" stop-color="#0b192e" stop-opacity=".87"/><stop offset=".72" stop-color="#0b192e" stop-opacity="0"/></linearGradient>
+  <clipPath id="border"><rect width="1200" height="328" rx="28"/></clipPath>
+  <path id="fir" d="M0 0L-14 35L-8 33L-23 61L-13 57L-32 90L-4 85V100H4V85L32 90L13 57L23 61L8 33L14 35Z"/>
+  <path id="star" d="M0 -7Q1 -1 6 0Q1 1 0 7Q-1 1 -6 0Q-1 -1 0 -7" fill="#d9ffff"/>
+</defs>
+<g clip-path="url(#border)">
+<rect width="1200" height="328" fill="url(#sky)"/>
+<circle cx="953" cy="160" r="259" fill="url(#glow)"/>
+<circle cx="550" cy="14" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="677" cy="25" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="804" cy="58" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="931" cy="113" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1058" cy="47" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="1185" cy="146" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="665" cy="124" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="792" cy="124" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="919" cy="146" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1046" cy="47" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1173" cy="113" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="653" cy="58" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="780" cy="25" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="907" cy="14" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="1034" cy="25" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1161" cy="58" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="641" cy="113" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="768" cy="47" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="895" cy="146" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1022" cy="124" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="1149" cy="124" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="629" cy="146" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="756" cy="47" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="883" cy="113" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1010" cy="58" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1137" cy="25" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="617" cy="14" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="744" cy="25" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="871" cy="58" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="998" cy="113" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="1125" cy="47" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="605" cy="146" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="732" cy="124" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="859" cy="124" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="986" cy="146" r="1.15" fill="#c8ffff" opacity=".55"/>
+<circle cx="1113" cy="47" r="1.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="593" cy="113" r="0.65" fill="#c8ffff" opacity=".55"/>
+<circle cx="720" cy="58" r="1.15" fill="#c8ffff" opacity=".55"/>
+<use xlink:href="#star" x="702" y="95"/><use xlink:href="#star" x="1062" y="46"/><use xlink:href="#star" x="828" y="39"/>
+<circle cx="953" cy="152" r="65" fill="#b5ffec"/>
+<path d="M934 123Q934 116 941 120L988 148Q995 152 988 156L941 184Q934 188 934 181Z" fill="#146075"/>
+<path fill="#246384" d="M360 266L557 186 611 202 757 127 801 161 816 156 921 217 1033 168 1079 181 1200 104V328H360Z"/>
+<path fill="#144462" d="M310 315L600 177 713 213 808 192 944 246 1094 154 1131 163 1200 107V328H310Z"/>
+<g fill="#103953">
+<use xlink:href="#fir" transform="translate(500 120) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(517 117) scale(0.48)"/>
+<use xlink:href="#fir" transform="translate(534 122) scale(0.45)"/>
+<use xlink:href="#fir" transform="translate(551 119) scale(0.41)"/>
+<use xlink:href="#fir" transform="translate(568 122) scale(0.37)"/>
+<use xlink:href="#fir" transform="translate(585 135) scale(0.33)"/>
+<use xlink:href="#fir" transform="translate(602 152) scale(0.30)"/>
+<use xlink:href="#fir" transform="translate(619 160) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(636 139) scale(0.48)"/>
+<use xlink:href="#fir" transform="translate(653 139) scale(0.45)"/>
+<use xlink:href="#fir" transform="translate(670 150) scale(0.41)"/>
+<use xlink:href="#fir" transform="translate(687 168) scale(0.37)"/>
+<use xlink:href="#fir" transform="translate(704 179) scale(0.33)"/>
+<use xlink:href="#fir" transform="translate(721 178) scale(0.30)"/>
+<use xlink:href="#fir" transform="translate(738 177) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(755 166) scale(0.48)"/>
+<use xlink:href="#fir" transform="translate(772 183) scale(0.45)"/>
+<use xlink:href="#fir" transform="translate(789 196) scale(0.41)"/>
+<use xlink:href="#fir" transform="translate(806 198) scale(0.37)"/>
+<use xlink:href="#fir" transform="translate(823 196) scale(0.33)"/>
+<use xlink:href="#fir" transform="translate(840 201) scale(0.30)"/>
+<use xlink:href="#fir" transform="translate(857 217) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(874 213) scale(0.48)"/>
+<use xlink:href="#fir" transform="translate(891 218) scale(0.45)"/>
+<use xlink:href="#fir" transform="translate(908 215) scale(0.41)"/>
+<use xlink:href="#fir" transform="translate(925 218) scale(0.37)"/>
+<use xlink:href="#fir" transform="translate(942 224) scale(0.33)"/>
+<use xlink:href="#fir" transform="translate(959 231) scale(0.30)"/>
+<use xlink:href="#fir" transform="translate(976 229) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(993 199) scale(0.48)"/>
+<use xlink:href="#fir" transform="translate(1010 190) scale(0.45)"/>
+<use xlink:href="#fir" transform="translate(1027 193) scale(0.41)"/>
+<use xlink:href="#fir" transform="translate(1044 201) scale(0.37)"/>
+<use xlink:href="#fir" transform="translate(1061 202) scale(0.33)"/>
+<use xlink:href="#fir" transform="translate(1078 192) scale(0.30)"/>
+<use xlink:href="#fir" transform="translate(1095 182) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(1112 162) scale(0.48)"/>
+<use xlink:href="#fir" transform="translate(1129 170) scale(0.45)"/>
+<use xlink:href="#fir" transform="translate(1146 174) scale(0.41)"/>
+<use xlink:href="#fir" transform="translate(1163 166) scale(0.37)"/>
+<use xlink:href="#fir" transform="translate(1180 154) scale(0.33)"/>
+<use xlink:href="#fir" transform="translate(1197 152) scale(0.30)"/>
+<use xlink:href="#fir" transform="translate(1214 159) scale(0.26)"/>
+<use xlink:href="#fir" transform="translate(1231 145) scale(0.48)"/>
+<path d="M480 136L926 255L1210 178V360H480Z"/></g>
+<g fill="#0c2b43">
+<use xlink:href="#fir" transform="translate(500 150) scale(0.55)"/>
+<use xlink:href="#fir" transform="translate(522 121) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(544 123) scale(0.94)"/>
+<use xlink:href="#fir" transform="translate(566 128) scale(0.86)"/>
+<use xlink:href="#fir" transform="translate(588 145) scale(0.79)"/>
+<use xlink:href="#fir" transform="translate(610 167) scale(0.71)"/>
+<use xlink:href="#fir" transform="translate(632 181) scale(0.63)"/>
+<use xlink:href="#fir" transform="translate(654 185) scale(0.55)"/>
+<use xlink:href="#fir" transform="translate(676 147) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(698 160) scale(0.94)"/>
+<use xlink:href="#fir" transform="translate(720 182) scale(0.86)"/>
+<use xlink:href="#fir" transform="translate(742 199) scale(0.79)"/>
+<use xlink:href="#fir" transform="translate(764 205) scale(0.71)"/>
+<use xlink:href="#fir" transform="translate(786 207) scale(0.63)"/>
+<use xlink:href="#fir" transform="translate(808 218) scale(0.55)"/>
+<use xlink:href="#fir" transform="translate(830 198) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(852 217) scale(0.94)"/>
+<use xlink:href="#fir" transform="translate(874 225) scale(0.86)"/>
+<use xlink:href="#fir" transform="translate(896 227) scale(0.79)"/>
+<use xlink:href="#fir" transform="translate(918 235) scale(0.71)"/>
+<use xlink:href="#fir" transform="translate(940 247) scale(0.63)"/>
+<use xlink:href="#fir" transform="translate(962 256) scale(0.55)"/>
+<use xlink:href="#fir" transform="translate(984 214) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(1006 204) scale(0.94)"/>
+<use xlink:href="#fir" transform="translate(1028 198) scale(0.86)"/>
+<use xlink:href="#fir" transform="translate(1050 203) scale(0.79)"/>
+<use xlink:href="#fir" transform="translate(1072 213) scale(0.71)"/>
+<use xlink:href="#fir" transform="translate(1094 215) scale(0.63)"/>
+<use xlink:href="#fir" transform="translate(1116 206) scale(0.55)"/>
+<use xlink:href="#fir" transform="translate(1138 157) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(1160 159) scale(0.94)"/>
+<use xlink:href="#fir" transform="translate(1182 169) scale(0.86)"/>
+<use xlink:href="#fir" transform="translate(1204 174) scale(0.79)"/>
+<use xlink:href="#fir" transform="translate(1226 167) scale(0.71)"/>
+<use xlink:href="#fir" transform="translate(1248 158) scale(0.63)"/>
+<use xlink:href="#fir" transform="translate(1270 157) scale(0.55)"/>
+<path d="M480 180L926 299L1210 222V360H480Z"/></g>
+<g fill="#071c31">
+<use xlink:href="#fir" transform="translate(500 173) scale(0.84)"/>
+<use xlink:href="#fir" transform="translate(527 118) scale(1.56)"/>
+<use xlink:href="#fir" transform="translate(554 126) scale(1.44)"/>
+<use xlink:href="#fir" transform="translate(581 145) scale(1.32)"/>
+<use xlink:href="#fir" transform="translate(608 172) scale(1.20)"/>
+<use xlink:href="#fir" transform="translate(635 192) scale(1.08)"/>
+<use xlink:href="#fir" transform="translate(662 202) scale(0.96)"/>
+<use xlink:href="#fir" transform="translate(689 209) scale(0.84)"/>
+<use xlink:href="#fir" transform="translate(716 162) scale(1.56)"/>
+<use xlink:href="#fir" transform="translate(743 188) scale(1.44)"/>
+<use xlink:href="#fir" transform="translate(770 211) scale(1.32)"/>
+<use xlink:href="#fir" transform="translate(797 223) scale(1.20)"/>
+<use xlink:href="#fir" transform="translate(824 229) scale(1.08)"/>
+<use xlink:href="#fir" transform="translate(851 242) scale(0.96)"/>
+<use xlink:href="#fir" transform="translate(878 267) scale(0.84)"/>
+<use xlink:href="#fir" transform="translate(905 229) scale(1.56)"/>
+<use xlink:href="#fir" transform="translate(932 240) scale(1.44)"/>
+<use xlink:href="#fir" transform="translate(959 232) scale(1.32)"/>
+<use xlink:href="#fir" transform="translate(986 228) scale(1.20)"/>
+<use xlink:href="#fir" transform="translate(1013 236) scale(1.08)"/>
+<use xlink:href="#fir" transform="translate(1040 247) scale(0.96)"/>
+<use xlink:href="#fir" transform="translate(1067 250) scale(0.84)"/>
+<use xlink:href="#fir" transform="translate(1094 180) scale(1.56)"/>
+<use xlink:href="#fir" transform="translate(1121 174) scale(1.44)"/>
+<use xlink:href="#fir" transform="translate(1148 179) scale(1.32)"/>
+<use xlink:href="#fir" transform="translate(1175 191) scale(1.20)"/>
+<use xlink:href="#fir" transform="translate(1202 196) scale(1.08)"/>
+<use xlink:href="#fir" transform="translate(1229 191) scale(0.96)"/>
+<path d="M480 224L926 343L1210 266V360H480Z"/></g>
+<rect width="1200" height="328" fill="url(#fade)"/>
+<g fill="none" stroke="#a0ffed" stroke-width="4" stroke-linecap="round"><path d="M799 106V78Q799 65 812 65H851M1055 65H1094Q1107 65 1107 78V106M799 206V234Q799 247 812 247H851M1055 247H1094Q1107 247 1107 234V206"/></g>
+<g font-family="Arial, 'Malgun Gothic', sans-serif">
+<circle cx="78" cy="75" r="6" fill="#62f3df"/><text x="98" y="82" fill="#86efdc" font-weight="bold" font-size="18" letter-spacing="4">LIVE VIDEO ENHANCEMENT</text>
+<text x="65" y="195" fill="#f4fbff" font-weight="bold" font-size="100" letter-spacing="-5">숲지기<tspan dx="30" font-size="49" font-weight="400" letter-spacing="2" fill="#7cebd8">SOOP</tspan></text>
+<text x="73" y="256" fill="#c1d6e9" font-size="23" letter-spacing="1">1080p Live &#160; / &#160; WebGPU &#160; / &#160; WebGL 2</text>
+</g></g></svg>
