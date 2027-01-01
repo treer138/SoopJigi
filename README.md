@@ -1,4 +1,4 @@
-<p align="center"><img src="./soopjigi.svg" width="100%" alt="숲지기 · SoopJigi 1080p 라이브 영상 보정"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/treer138/SoopJigi/bd55a1c4cc70773bc7fa86064b8518767e4c4f35/soopjigi.svg" width="100%" alt="숲지기 · SoopJigi 1080p 라이브 영상 보정"></p>
 
 <h1 align="center">숲지기 · SoopJigi</h1>
 
